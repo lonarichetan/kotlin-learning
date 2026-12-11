@@ -1,0 +1,10 @@
+data class Student(
+    val name: String,
+    val age: Int
+)
+
+fun main() {
+    val student = Student("Chetan", 20)
+
+    println(student)
+}
